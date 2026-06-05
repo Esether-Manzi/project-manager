@@ -1,0 +1,6 @@
+{
+  "name": "Crop Recommender Project Planner",
+  "description": "Project management plan, Gantt chart, and milestone tracking tool for the Machine Learning-Based Crop Recommendation System, including beginner team workflows, Git guidelines, and task assignments for Aketch and Esether.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
